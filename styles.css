@@ -1,0 +1,296 @@
+body {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  display: block;
+}
+
+.center-content {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+.center-content-left {
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.row {
+  height: 15%;
+  width: 100%;
+  display: flex;
+}
+
+.row-half {
+  height: 100%;
+  width: 47.5%;
+  display: flex;
+}
+.row-side {
+  height: 100%;
+  width: 70%;
+  display: flex;
+}
+.row-middle {
+  height: 100%;
+  width: 30%;
+}
+
+.row-middle img {
+  width: 60%;
+  height: 60%;
+  object-fit: contain;
+  
+}
+.row-middle img:hover {
+  cursor: pointer;
+}
+.row-gap {
+  height: 100%;
+  width: 5%;
+}
+.row-box2 {
+  height: 100%;
+  width: 25%;
+}
+
+.row2 {
+  height: 85%;
+  width: 100%;
+  display: flex;
+}
+.column {
+  height: 100%;
+  width: 10%;
+  display: block;
+}
+.half-column {
+  height: 50%;
+  width: 100%;
+  display: flex;
+}
+
+.half-column img {
+  width: 100%;
+  height: 100%;
+}
+.int-display {
+  height: 100%;
+  width: 45%;
+  display: flex;
+}
+.int-display img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+ 
+}
+
+
+.border-column {
+  height: 100%;
+  width: 15%;
+}
+.border-box {
+  height: 100%;
+  width: 50%;
+  display: flex;
+}
+
+.board {
+  height: 50vw;
+  width: 50vw;
+  max-height: 100%;
+  max-width: 100%;
+  display: grid;
+  place-items: center;
+}
+
+.cell {
+  width: 90%;
+  height: 90%;
+}
+
+.cell:hover {
+  cursor: pointer;
+}
+.cell img {
+  width: 100%;
+  height: 100%;
+}
+
+.purple {
+  background-color: #3a246d;
+}
+
+/* colors */
+.green {
+  background-color: #008d24;
+}
+.light_blue {
+  background-color: #0b69c0;
+}
+
+.red {
+  background-color: #ca1b22;
+}
+.orange {
+  background-color: #ea6626;
+}
+.black {
+  background-color: #000000;
+}
+.white {
+  background-color: #ffffff;
+}
+.unchecked-grey {
+  background-color: #868686;
+}
+.grey {
+  background-color: #a9a9a9;
+}
+.dark-grey {
+  background-color: #707070;
+}
+.text-white {
+  color: #ffffff;
+}
+/* Gameplay */
+.tablet-row {
+  width: 0%;
+  height: 0%;
+  }
+  .tablet-row img {
+    width: 100%;
+    height: 100%;
+    }
+.remove {
+  display: none;
+}
+
+.easy {
+  grid-template-columns: repeat(10, 10%);
+  grid-template-rows: repeat(10, 10%);
+}
+.medium {
+  grid-template-columns: repeat(16, 6.25%);
+  grid-template-rows: repeat(16, 6.25%);
+}
+.hard {
+  grid-template-columns: repeat(25, 4%);
+  grid-template-rows: repeat(25, 4%);
+}
+@media only screen and (max-width: 1400px) {
+  .column {
+    height: 100%;
+    width: 15%;
+    display: block;
+    .border-column {
+      height: 100%;
+      width: 10%;
+    }
+  }
+}
+@media only screen and (max-width: 800px) {
+  .row-middle img {
+    width: 70%;
+    height: 70%;
+    object-fit: contain;
+  }
+  .tablet-row {
+    height: 15%;
+    width: 100%;
+  }
+  .row {
+    height: 25%;
+    width: 100%;
+    display: flex;
+  }
+  .row2 {
+    height: 60%;
+    width: 100%;
+  }
+  .column {
+    display: none;
+  }
+  .border-column {
+    display: none;
+  }
+  .border-box {
+    width: 100%;
+    height: 100%;
+    display: flex;
+  }
+  .board {
+    height: 100%;
+    width: 100%;
+  }
+}
+@media only screen and (max-width:  600px) {
+  .tablet-row {
+    height: 10%;
+    width: 100%;
+  }
+  .row {
+    height: 30%;
+    width: 100%;
+    display: flex;
+  }
+  .row2 {
+    height: 60%;
+    width: 100%;
+  }
+  .column {
+    display: none;
+  }
+  .border-column {
+    display: none;
+  }
+  .border-box {
+    width: 100%;
+    height: 100%;
+    display: flex;
+  }
+  .board {
+    height: 100%;
+    width: 100%;
+  }
+}
+@media only screen and (max-width: 400px) {
+  .tablet-row {
+    width: 0%;
+    height: 0%;
+    }
+  .row {
+    height: 40%;
+    width: 100%;
+    display: block;
+  }
+  .row2 {
+    height: 60%;
+    width: 100%;
+  }
+  .row-half {
+    height: 50%;
+    width: 100%;
+    display: flex;
+  }
+  .row-gap {
+    display: none;
+  }
+  .column {
+    display: none;
+  }
+  .border-column {
+    display: none;
+  }
+  .border-box {
+    width: 100%;
+    height: 100%;
+    display: flex;
+  }
+  .board {
+    height: 100%;
+    width: 100%;
+  }
+}
