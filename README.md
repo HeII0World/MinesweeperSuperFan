@@ -38,8 +38,11 @@ How to run the game
 Future Updates
 
 • Stop mines from spawning on the same square twice so the mine count is always exact.
+
 • timer and mine counter displays working.
+
 • win screen for when you clear the whole board.
+
 • Display adjacent mine numbers (1–8)
 
 
