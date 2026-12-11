@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>MineSweeper</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="images/sweeperBomb.png" type="image/png">
+
+  </head>
+  <body>
+    <!-- start of top row -->
+    <div class="tablet-row red">
+      <img
+      src="images/MinesweeperBanner2.png"
+      >
+    </div>
+    <div class="red row">
+      <div class="grey row-half">
+        <div class="grey row-side">
+          <div class="grey int-display center-content ">
+            <img
+            src="images/Timer.png"
+
+            alt="Timer"
+        
+          />
+          </div>
+        </div>
+        <div class="grey row-middle center-content">
+          <img
+            src="images/mineSweeperReset.png"
+            alt="Reset"
+            onclick="clearBoard()"
+          />
+        </div>
+      </div>
+
+      <div class="grey row-gap"></div>
+
+      <div class="white row-half">
+        <div class="grey row-middle center-content">
+          <img
+            src="images/mineSweeperReset.png"
+            alt="Flag"
+            onclick="changeDifficulty()"
+          />
+        </div>
+        <div class="grey row-side center-content-left">
+          <div class="grey int-display center-content ">
+            <img
+            src="images/Timer.png"
+
+            alt="Timer"
+        
+          />
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- end of top row -->
+
+    <div class="purple row2">
+      <div class="black column">
+        <div class="green half-column">
+          <img src="images/mineSweeperBanner.png" alt="Banner" />
+        </div>
+        <div class="red half-column">
+          <img src="images/mineSweeperBanner.png" alt="Banner" />
+        </div>
+      </div>
+      <div class="grey border-column"></div>
+      <div class="grey border-box center-content">
+        <!-- start of board -->
+
+        <div class="dark-grey board"></div>
+      </div>
+      <div class="grey border-column"></div>
+      <div class="black column">
+        <div class="green half-column">
+          <img src="images/mineSweeperBanner.png" alt="Banner" />
+        </div>
+        <div class="red half-column">
+          <img src="images/mineSweeperBanner.png" alt="Banner" />
+        </div>
+      </div>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
