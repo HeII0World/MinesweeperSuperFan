@@ -27,7 +27,7 @@ How to run the game
 
 (Web)
 
-1. Link in About or copy link https://heii0world.github.io/MinesweeperSuperFan/ 
+1. Link in About or click this link https://heii0world.github.io/MinesweeperSuperFan/ 
 
 (Download)
 
