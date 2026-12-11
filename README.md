@@ -30,8 +30,8 @@ How to Run (Web)
 How to Run (Download)
 
 1. Download the project folder.
-2. Keep index.html, styles.css, index.js, and the images and sounds folders in the same place.
-3. Open index.html
+2. Extract the zip file.
+4. Open index.html.
 
 Future Updates
 
