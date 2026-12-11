@@ -23,11 +23,13 @@ Controls
 • Top-Left Button: Reset the board.
 • Top-Right Button: Switch between Easy, Medium, and Hard.
 
-How to Run (Web)
+How to run the game.
+
+(Web)
 
 1. Link in About or copy link https://heii0world.github.io/MinesweeperSuperFan/ 
 
-How to Run (Download)
+(Download)
 
 1. Download the project folder.
 2. Extract the zip file.
