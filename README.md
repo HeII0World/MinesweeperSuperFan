@@ -23,7 +23,7 @@ Controls
 • Top-Left Button: Reset the board.
 • Top-Right Button: Switch between Easy, Medium, and Hard.
 
-How to run the game.
+How to run the game
 
 (Web)
 
